@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # smart_attendance
 
 A smart attendance system using Flutter and Firebase with dynamic QR code.
@@ -15,3 +16,7 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# Smart_attendance_app
+this  is my git reposity
+>>>>>>> 7fe32cc60c09291cf9b999a1d376b16c794a92b3
