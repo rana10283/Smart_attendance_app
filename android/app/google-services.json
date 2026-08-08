@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "315048780104",
+    "firebase_url": "https://smart-attendance-fac50-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "smart-attendance-fac50",
+    "storage_bucket": "smart-attendance-fac50.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:315048780104:android:81c26e8ac8cf3fc67b137d",
+        "android_client_info": {
+          "package_name": "com.abujobail.smartattendance.smart_attendance"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfhcFlGu4tf-ZODAOCVwbzwchADHSsqtU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
